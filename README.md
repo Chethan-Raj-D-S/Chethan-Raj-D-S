@@ -6,7 +6,7 @@
 <!-- DYNAMIC TYPING SVG (FITTED & RESPONSIVE) -->
 <p align="center">
   <a href="https://github.com/Chethan-Raj-D-S">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2400&pause=1000&color=00F5FF&center=true&vCenter=true&width=500&lines=Autonomous+Agent+Infrastructure;Sub-4ms+pgvector+Hybrid+Search;109k%2B+TPS+Double-Entry+Ledger;CDC+Enterprise+Warehouse;Hyperledger+Fabric+Consensus" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=16&duration=2400&pause=1000&color=00F5FF&center=true&vCenter=true&width=500&lines=0-to-1+Autonomous+Agent+Runtimes;100%25+Offline+Git+AST+Intelligence;Sub-4ms+pgvector+Hybrid+Search;109k%2B+TPS+Double-Entry+Ledger;DuckDB+Star-Schema+CDC+Warehouse;Hyperledger+Fabric+Consensus" alt="Typing SVG" />
   </a>
 </p>
 
@@ -28,90 +28,74 @@
 
 ## 🏛️ Executive Architectural Summary
 
-> **Hands-on Technical Lead & Principal Solutions Architect** | **IIT Delhi Executive CTO Alumnus** | **B.E. Electrical & Electronics Engineering (85.60%)**  
-> Bridging cutting-edge **Agentic AI Frameworks**, **High-Throughput Financial Ledgers**, and **Enterprise Data Warehouses**. Proven expertise unblocking high-velocity engineering pods, enforcing zero-trust API security, and transforming complex enterprise mandates into production-grade systems.
-
-<div align="center">
-
-```mermaid
-flowchart LR
-    A["🤖 Autonomous Agents\n(FastMCP / LangGraph)"] --> B["⚡ High-Performance Retrieval\n(pgvector HNSW + BM25 RRF)"]
-    B --> C["💳 Immutable Ledgers\n(Double-Entry / 109k TPS)"]
-    C --> D["📊 Analytical Warehouse\n(Watermarked CDC / DuckDB)"]
-    D --> E["🛡️ Zero-Trust Governance\n(DPDP 2023 / OWASP API Top 10)"]
-
-    style A fill:#1e1e2f,stroke:#00f5ff,stroke-width:2px,color:#fff
-    style B fill:#1e1e2f,stroke:#7928ca,stroke-width:2px,color:#fff
-    style C fill:#1e1e2f,stroke:#ff0080,stroke-width:2px,color:#fff
-    style D fill:#1e1e2f,stroke:#00dfd8,stroke-width:2px,color:#fff
-    style E fill:#1e1e2f,stroke:#ff4b4b,stroke-width:2px,color:#fff
-```
-
-</div>
+> **Hands-on Technical Lead & Principal Solutions Architect | IIT Delhi Executive CTO Alumnus | B.E. Electrical & Electronics Engineering (85.60%)**  
+> Bridging cutting-edge **Agentic AI Frameworks & MCP Tooling**, **High-Throughput Financial Ledgers**, and **Enterprise Data Warehouses**. Proven expertise unblocking high-velocity engineering pods, enforcing zero-trust API security, and transforming complex enterprise mandates into production-grade systems.
 
 ---
 
-## ⚡ Core Systems & Production Reference Architectures
+## 🚀 Core Systems & Reference Architectures
 
-<details open>
-<summary><b>🤖 1. Agentic AI, FastMCP & Vector Retrieval Runtimes (Click to Expand)</b></summary>
-<br>
+### 1. Agentic AI, MCP Tooling & Code Intelligence
 
-* **[AgentMesh-MCP](https://github.com/Chethan-Raj-D-S/agentmesh-mcp)** — *Production-Grade Multi-Agent Runtime & Sandbox*  
-  `Standard: FastMCP` • `Execution: StateGraph DAG` • `15/15 Tests Passed`  
-  Dynamic StateGraph cyclic/acyclic task execution engine with AST-filtered Python sandboxing, pgvector memory, and a 3-tier Human-in-the-Loop (HITL) safety gatekeeper.
-  
-* **[PgVector-HybridEngine](https://github.com/Chethan-Raj-D-S/pgvector-hybrid-engine)** — *Enterprise Semantic + Lexical Hybrid Search*  
-  `Latency: Sub-4ms` • `Fusion: Pure SQL RRF` • `Embeddings: 384d HNSW`  
-  High-scale PostgreSQL 16 retrieval fusing 384d HNSW dense vector embeddings with BM25 full-text search and Cross-Encoder neural reranking.
+| Project | Architecture & Highlights | Stack & Benchmarks |
+| :--- | :--- | :--- |
+| **[GitArchaeologist-MCP](https://github.com/Chethan-Raj-D-S/gitarchaeologist-mcp)** | 100% Offline Model Context Protocol (MCP) server providing AST-scoped semantic blame, topological blast-radius calculation, commit archaeology, and token-bounded working tree diffs. | `Python`, `MCP`, `AST Analysis`, `Git Graph` *(16/16 tests)* |
+| **[AgentMesh-MCP](https://github.com/Chethan-Raj-D-S/agentmesh-mcp)** | Enterprise multi-agent orchestration runtime featuring dynamic StateGraph DAG execution, FastMCP protocol integration, AST-filtered Python execution sandbox, and 3-tier HITL safety gates. Listed on Agensi. | `Python`, `FastMCP`, `StateGraph`, `AST Sandbox` *(20/20 tests)* |
+| **[PgVector-HybridEngine](https://github.com/Chethan-Raj-D-S/pgvector-hybrid-engine)** | Enterprise hybrid search engine combining BM25 full-text lexical search with 384d HNSW dense embeddings via pure-SQL Reciprocal Rank Fusion (RRF) and Cross-Encoder neural reranking. | `PostgreSQL 16`, `pgvector`, `HNSW`, `RRF` *(<4ms search latency)* |
 
-* **LangChain & LangGraph Conversational RAG**  
-  `Retrieval: History-Aware` • `Memory: PostgresChatMessageHistory` • `LLM: Gemini 2.5`  
-  Employs `createHistoryAwareRetriever` for multi-turn query reformulation, persistent session memory in PostgreSQL, and Google GenAI embeddings.
+<details>
+<summary><b>🔍 Deep Dive: Agentic & MCP Architecture</b></summary>
 
-* **JARVIS (Local-First AI OS)**  
-  `Privacy: 100% On-Device` • `Voice: Kokoro & Whisper` • `Memory: Local Vector WAL`  
-  Runs on-device with zero cloud data egress. Features editable local vector memory, intent classification, and explicit approval gates.
+```mermaid
+graph TD
+    User([Developer / IDE]) --> Agent[Claude Code / Cursor]
+    Agent -->|Stdio JSON-RPC| MCP[GitArchaeologist-MCP / AgentMesh-MCP]
+    MCP --> AST[AST Call-Graph Visitor]
+    MCP --> GitEngine[Porcelain Blame & Churn Engine]
+    MCP --> Sandbox[Ephemeral Python Sandbox]
+    Sandbox -->|Security Gate| ASTGuard[AST AST_Node Blocklist]
+    ASTGuard --> SafeExec[Isolated Execution]
+    MCP --> Memory[(pgvector HNSW Memory)]
+```
 
-</details>
-
-<details open>
-<summary><b>📊 2. High-Throughput Data Infrastructure & FinTech Ledgers (Click to Expand)</b></summary>
-<br>
-
-* **[LedgerMatch-Recon](https://github.com/Chethan-Raj-D-S/ledgermatch-recon)** — *Double-Entry Invariant Reconciliation Engine*  
-  `Throughput: 109,400+ rec/sec` • `Invariant: Zero-Sum Verified` • `Replay: SHA-256`  
-  Stripe-grade immutable financial ledger enforcing `sum(debit) == sum(credit)` constraints with multi-way matching (1:1, 1:N batch, N:M FX tolerance) and SHA-256 idempotency replay protection.
-
-* **[Airflow-WarehouseSync](https://github.com/Chethan-Raj-D-S/airflow-warehousesync)** — *Watermarked Incremental CDC & Columnar Star Schema*  
-  `Rollup Query: 2.7ms (20.2x Faster)` • `OLTP Contention: 0 Locks` • `Ingestion: 6,320+ rec/sec`  
-  Dual-cursor non-blocking CDC extraction into a DuckDB Star-Schema with SCD Type 2 dimension versioning and 4-phase zero-downtime expand/contract schema evolution.
-
-* **MicroDev-Tracker (Enterprise Expense RBAC)**  
-  `Stack: Next.js 14 + Prisma` • `Security: JWT Middleware` • `RBAC: 3-Tier Customer/Constructor/Admin`  
-  Full-stack expense engine featuring multi-tenant role-based access control and real-time capital disbursement tracking.
-
-* **Job Intelligence Aggregator**  
-  `Pipelines: 6 Upstream Providers` • `Database: SQLite WAL` • `Filter: Rule-Based Firewall`  
-  Automated ingestion platform orchestrating JobSpy, Algolia API, Lever, Greenhouse, and RSS feeds with noise filtering.
-
-* **Proofline Python SDK**  
-  `Transport: Sync & Async httpx` • `Typing: OpenAPI Generated` • `Resilience: Exponential Backoff`  
-  Published distribution client library with strict schema typing and automated retries.
+* **Zero-Hallucination Tool Contracts:** Built on the standardized Model Context Protocol (MCP) for decoupled agent-tool execution across Cursor and Claude Code.
+* **100% Offline Air-Gapped Codebase Analysis:** Calculates exact call-site blast radius and author lineage without sending code to cloud services.
+* **State Graph Determinism:** Cyclic graph topologies supporting retry checkpoints, state time-travel snapshots, and human authorization interruption gates.
 
 </details>
 
-<details open>
-<summary><b>🛡️ 3. Security, Regulatory Governance & Distributed Consensus (Click to Expand)</b></summary>
-<br>
+---
 
-* **[SecGuard-DPDP](https://github.com/Chethan-Raj-D-S/secguard-dpdp)** — *OWASP API Security Auditor & Statutory Privacy Vault*  
-  `Scan Speed: 256 Routes in 0.94ms` • `Compliance: DPDP 2023 + GDPR` • `Redaction: 32k+ rec/sec`  
-  Automated API security scanner for BOLA/IDOR, broken auth, and leaky models, paired with high-speed PII redaction and cryptographic pseudonymization vaults.
+### 2. High-Throughput Financial Ledgers & Enterprise Data Platforms
 
-* **Fabric-ConsensusLedger (Private Reference Architecture)**  
-  `Framework: Hyperledger Fabric` • `Consensus: Raft Orderer` • `State DB: CouchDB`  
-  Multi-organization MSP channels on Hyperledger Fabric with Raft consensus packaging and zero-trust cryptographic block hash verification.
+| Project | Architecture & Highlights | Stack & Benchmarks |
+| :--- | :--- | :--- |
+| **[LedgerMatch-Recon](https://github.com/Chethan-Raj-D-S/ledgermatch-recon)** | High-throughput double-entry transaction reconciliation engine enforcing zero-sum invariants, multi-way fuzzy matching, and idempotent transaction replaying. | `Python`, `FinTech`, `Double-Entry` *(109k+ rec/sec, 0 variance)* |
+| **[Airflow-WarehouseSync](https://github.com/Chethan-Raj-D-S/airflow-warehousesync)** | Watermarked CDC pipeline synchronizing OLTP mutations to DuckDB Star-Schema with SCD Type 2 dimension tracking and zero-downtime expand/contract schema evolution. | `Apache Airflow`, `DuckDB`, `CDC`, `Star-Schema` *(20.2x rollup speedup)* |
+
+<details>
+<summary><b>🔍 Deep Dive: Financial Reconciliation & Warehouse Invariants</b></summary>
+
+* **Idempotency Replay Harness:** In-memory ledger processing up to 109,240 records/second while strictly preventing duplicate debits and duplicate credits under simulated network drops.
+* **Star-Schema Rollups:** Pre-aggregated dimensional rollups achieving 2.70ms aggregation query response times compared to 54.42ms raw transactional OLTP queries with zero row locks.
+
+</details>
+
+---
+
+### 3. API Security, Compliance & Distributed Consensus
+
+| Project | Architecture & Highlights | Stack & Benchmarks |
+| :--- | :--- | :--- |
+| **[SecGuard-DPDP](https://github.com/Chethan-Raj-D-S/secguard-dpdp)** | Automated OWASP API Security top-10 auditor and Indian DPDP 2023 / GDPR compliance validator featuring AES-256 cryptographic token vaults. | `OWASP API Top 10`, `DPDP 2023`, `GDPR`, `Vault` *(256 routes in 0.94ms)* |
+| **Fabric-ConsensusLedger** *(Private Architecture)* | Permissioned consortium blockchain engine featuring multi-org MSP channel isolation, Raft consensus orderer packaging, and an automated cryptographic immutability auditor. | `Hyperledger Fabric`, `Raft Consensus`, `Docker` *(Private Demo Available)* |
+
+<details>
+<summary><b>🔍 Deep Dive: Security Vaults & Immutability Auditing</b></summary>
+
+* **Sub-Millisecond Policy Enforcement:** Static AST routing and regex tokenizers screening 256 API endpoints in 0.94ms with zero memory leaks.
+* **DPDP 2023 Data Principal Safeguards:** Irreversible pseudonymization tokens mapping sensitive customer identities to isolated, cryptographically salted key vaults.
+* **Consortium Immutability:** Raft consensus packaging and zero-trust cryptographic block hash verification.
 
 </details>
 
