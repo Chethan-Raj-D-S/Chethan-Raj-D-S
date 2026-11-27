@@ -10,12 +10,18 @@
   </a>
 </p>
 
-<!-- QUICK ACTION SOCIAL BADGES (100% RELIABLE) -->
+<!-- DIRECT COMMUNICATION CHANNELS -->
 <p align="center">
   <a href="https://www.linkedin.com/in/chethan-raj-b511ba1b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  &nbsp;
   <a href="mailto:chethanraj.d.s@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  &nbsp;
   <a href="https://wa.me/917982315503"><img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp" /></a>
-  <a href="https://github.com/Chethan-Raj-D-S?tab=repositories"><img src="https://img.shields.io/badge/Open_To_Work-Immediate-00C853?style=for-the-badge" alt="Open To Work" /></a>
+</p>
+
+<!-- ELEGANT OPERATIONAL STATUS LINE -->
+<p align="center">
+  <b>🟢 Status:</b> Available Immediately &nbsp;•&nbsp; <b>⚡ Notice Period:</b> 0 Days &nbsp;•&nbsp; <b>📍 Location:</b> Mysuru / Bengaluru (Hybrid / On-Site)
 </p>
 
 ---
