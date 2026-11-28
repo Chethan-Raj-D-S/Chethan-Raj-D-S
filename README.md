@@ -39,6 +39,7 @@
 
 | Project | Architecture & Highlights | Stack & Benchmarks |
 | :--- | :--- | :--- |
+| **[LocalCodeRAG-MCP](https://github.com/Chethan-Raj-D-S/localcoderag-mcp)** | 100% Offline Hybrid AST Code Retrieval MCP Server. Combines BM25 lexical search with dense vector embeddings via Reciprocal Rank Fusion (RRF) over local SQLite FTS5 with zero cloud egress. | `Python`, `MCP`, `SQLite FTS5`, `AST Chunker`, `RRF` *(9/9 tests, <6ms latency)* |
 | **[GitArchaeologist-MCP](https://github.com/Chethan-Raj-D-S/gitarchaeologist-mcp)** | 100% Offline Model Context Protocol (MCP) server providing AST-scoped semantic blame, topological blast-radius calculation, commit archaeology, and token-bounded working tree diffs. | `Python`, `MCP`, `AST Analysis`, `Git Graph` *(16/16 tests)* |
 | **[AgentMesh-MCP](https://github.com/Chethan-Raj-D-S/agentmesh-mcp)** | Enterprise multi-agent orchestration runtime featuring dynamic StateGraph DAG execution, FastMCP protocol integration, AST-filtered Python execution sandbox, and 3-tier HITL safety gates. Listed on Agensi. | `Python`, `FastMCP`, `StateGraph`, `AST Sandbox` *(20/20 tests)* |
 | **[PgVector-HybridEngine](https://github.com/Chethan-Raj-D-S/pgvector-hybrid-engine)** | Enterprise hybrid search engine combining BM25 full-text lexical search with 384d HNSW dense embeddings via pure-SQL Reciprocal Rank Fusion (RRF) and Cross-Encoder neural reranking. | `PostgreSQL 16`, `pgvector`, `HNSW`, `RRF` *(<4ms search latency)* |
@@ -70,6 +71,7 @@ graph TD
 
 | Project | Architecture & Highlights | Stack & Benchmarks |
 | :--- | :--- | :--- |
+| **[DuckLake-MCP](https://github.com/Chethan-Raj-D-S/ducklake-mcp)** | 100% Offline Model Context Protocol (MCP) server powered by DuckDB. Zero-copy vectorized SQL over local Parquet, CSV, and JSON with sub-50ms statistical profiling and context protection. | `DuckDB`, `MCP`, `Parquet`, `Vectorized SQL` *(13/13 tests)* |
 | **[LedgerMatch-Recon](https://github.com/Chethan-Raj-D-S/ledgermatch-recon)** | High-throughput double-entry transaction reconciliation engine enforcing zero-sum invariants, multi-way fuzzy matching, and idempotent transaction replaying. | `Python`, `FinTech`, `Double-Entry` *(109k+ rec/sec, 0 variance)* |
 | **[Airflow-WarehouseSync](https://github.com/Chethan-Raj-D-S/airflow-warehousesync)** | Watermarked CDC pipeline synchronizing OLTP mutations to DuckDB Star-Schema with SCD Type 2 dimension tracking and zero-downtime expand/contract schema evolution. | `Apache Airflow`, `DuckDB`, `CDC`, `Star-Schema` *(20.2x rollup speedup)* |
 
@@ -87,6 +89,7 @@ graph TD
 
 | Project | Architecture & Highlights | Stack & Benchmarks |
 | :--- | :--- | :--- |
+| **[AirgapGuard-MCP](https://github.com/Chethan-Raj-D-S/airgapguard-mcp)** | 100% Offline Secret & PII Scrubbing Sentinel MCP Server. Shannon entropy detection ($H \ge 4.3$) and deterministic in-memory reversible mocking preventing LLM credential leaks. | `Security`, `MCP`, `Entropy`, `Zero-Trust` *(13/13 tests, 4ms latency)* |
 | **[SecGuard-DPDP](https://github.com/Chethan-Raj-D-S/secguard-dpdp)** | Automated OWASP API Security top-10 auditor and Indian DPDP 2023 / GDPR compliance validator featuring AES-256 cryptographic token vaults. | `OWASP API Top 10`, `DPDP 2023`, `GDPR`, `Vault` *(256 routes in 0.94ms)* |
 | **Fabric-ConsensusLedger** *(Private Architecture)* | Permissioned consortium blockchain engine featuring multi-org MSP channel isolation, Raft consensus orderer packaging, and an automated cryptographic immutability auditor. | `Hyperledger Fabric`, `Raft Consensus`, `Docker` *(Private Demo Available)* |
 
